@@ -9,8 +9,32 @@ function Eyebrow({children}:{children:React.ReactNode}) {return <p className="ey
 function Status() {return <span className="status"><span aria-hidden="true">●</span> {draftStatus}</span>}
 function PageIntro({label,title,children}:{label:string;title:string;children:React.ReactNode}) {return <header className="page-intro"><Eyebrow>{label}</Eyebrow><h1>{title}</h1><p className="lede">{children}</p></header>}
 function BlockCard({block}:{block:Block}) {return <Link to={`/formation/${block.id}`} className="block-card"><span className="card-top"><span className="block-number">{block.id}</span><span className="small-label">FORMATION BLOCK</span><span className="card-arrow" aria-hidden="true">↗</span></span><h3>{block.title}</h3><p>{block.subtitle}</p><span className="card-bottom">Explore formation <span aria-hidden="true">→</span></span></Link>}
+function WorshipMotif() {
+  return <svg className="worship-motif" viewBox="0 0 440 190" fill="none" aria-hidden="true">
+    <g className="music-staff" stroke="currentColor" strokeWidth="1">
+      {[65,80,95,110,125].map(y=><path key={y} d={`M -15 ${y} C 100 ${y-55}, 295 ${y+55}, 455 ${y-12}`}/>)}
+    </g>
+    <g stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+      <path d="M100 106V48L139 40V97M100 59L139 51"/>
+      <ellipse cx="93" cy="108" rx="8" ry="5" transform="rotate(-22 93 108)" fill="currentColor"/>
+      <ellipse cx="132" cy="99" rx="8" ry="5" transform="rotate(-22 132 99)" fill="currentColor"/>
+      <path d="M310 132V72C321 79 329 85 322 96"/>
+      <ellipse cx="303" cy="134" rx="8" ry="5" transform="rotate(-22 303 134)" fill="currentColor"/>
+    </g>
+    <path d="M175 157Q198 148 220 158Q242 148 265 157V180Q243 170 220 180Q197 170 175 180Z" stroke="currentColor" strokeWidth="1.5"/>
+    <path d="M220 158V180" stroke="currentColor"/>
+  </svg>;
+}
 function Home() {return <>
- <section className="hero"><div className="hero-copy"><Eyebrow>JESUS YOUTH UK · MUSIC MINISTRY</Eyebrow><h1>Called to worship.<br/><em>Formed to serve.</em></h1><p className="lede">A journey of Scripture, prayer and fellowship. Growing together as music ministers, leading others towards a deeper encounter with Jesus Christ.</p><div className="hero-actions"><a className="button" href="#/formation">Explore the formation <span aria-hidden="true">↓</span></a><Link to="/programme" className="text-link">View programme →</Link></div><div className="hero-facts"><span><strong>5</strong> formation blocks</span><span><strong>1½</strong> days together</span><span><strong>1</strong> heart of worship</span></div></div><div className="sacred-art" aria-hidden="true"><div className="arch arch-outer"/><div className="arch arch-inner"/><div className="cross"/><div className="art-rays"/><div className="art-caption">IN SPIRIT AND IN TRUTH<span>JOHN 4:24</span></div></div></section>
+ <section className="hero"><div className="hero-copy"><Eyebrow>JESUS YOUTH UK · MUSIC MINISTRY</Eyebrow><h1>Called to worship.<br/><em>Formed to serve.</em></h1><p className="lede">A formation journey for those who sing, play and lead others in prayer. Rooted in Scripture and fellowship, we offer our musical gifts in praise and worship, helping others encounter Jesus Christ.</p><div className="hero-actions"><a className="button" href="#/formation">Explore the formation <span aria-hidden="true">↓</span></a><Link to="/programme" className="text-link">View programme →</Link></div><div className="hero-facts"><span><strong>5</strong> formation blocks</span><span><strong>1½</strong> days together</span><span><strong>1</strong> heart of worship</span></div></div><div className="sacred-art" aria-hidden="true"><div className="arch arch-outer"/><div className="arch arch-inner"/><div className="cross"/><div className="art-rays"/><WorshipMotif/><div className="art-caption">IN SPIRIT AND IN TRUTH<span>JOHN 4:24</span></div></div></section>
+ <section className="ministry-intro" aria-labelledby="ministry-title">
+   <div className="ministry-intro-heading"><Eyebrow>THE HEART OF MUSIC MINISTRY</Eyebrow><h2 id="ministry-title">Our gifts become an offering.</h2><p>We form the person behind the voice and the instrument, so that music becomes a way to pray together and serve the Church.</p></div>
+   <div className="ministry-values">
+     <article><span className="ministry-symbol" aria-hidden="true">♩</span><h3>Praise with gratitude</h3><p>Offer our voices and instruments in thanksgiving for who God is and all He has done.</p></article>
+     <article><span className="ministry-symbol" aria-hidden="true">✝</span><h3>Worship with reverence</h3><p>Let Scripture, song and silence turn our attention to Christ and deepen our prayer.</p></article>
+     <article><span className="ministry-symbol" aria-hidden="true">♬</span><h3>Lead with a servant’s heart</h3><p>Prepare together, listen to one another and help the whole community participate in worship.</p></article>
+   </div>
+ </section>
  <section className="formation-section" id="formation"><div className="section-heading"><div><Eyebrow>THE FORMATION JOURNEY</Eyebrow><h2>Rooted in faith. Ready for ministry.</h2></div><p>Five connected blocks. A shared foundation for a life of worship and service.</p></div>{[1,2].map(day=><section className="day-group" key={day}><div className="day-heading"><span className="day-pill">DAY {day}</span><h3>{day===1?'Foundation & practice':'Spiritual life & mission'}</h3><span className="day-line"/><span className="day-caption">{day===1?'Blocks 01–03':'Blocks 04–05'}</span></div><div className={`block-grid day-${day}`}>{blocks.filter(b=>b.day===day).map(b=><BlockCard block={b} key={b.id}/>)}</div></section>)}</section>
  <section className="resource-banner"><div><Eyebrow>A PLACE TO PREPARE</Eyebrow><h2>Everything for the journey.<br/><em>Gathered with care.</em></h2><p>Facilitator guides, presentations and practical resources will live here as materials are reviewed and approved.</p></div><div><Link to="/resources" className="button button-light">Visit the resource library ↗</Link><span className="banner-note">Placeholder resources · Materials awaiting approval</span></div></section><div className="notice"><span aria-hidden="true">✧</span><p><strong>A hub in formation.</strong> The five-block programme structure is approved. Teaching outlines and resources are working drafts for team review.</p></div>
  </>}
