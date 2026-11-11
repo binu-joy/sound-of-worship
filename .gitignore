@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Unreviewed uploads and internal ministry reference files
+/file-dump/
+/reference-materials/
