@@ -15,3 +15,42 @@
 @media(max-width:1050px){.ministry-intro{gap:30px;grid-template-columns:1fr 1.8fr}.ministry-values{gap:18px}}
 @media(max-width:760px){.ministry-intro{grid-template-columns:1fr;gap:28px}.ministry-intro-heading>p{max-width:560px}.worship-motif{bottom:72px;height:155px}}
 @media(max-width:480px){.ministry-values{grid-template-columns:1fr;gap:23px}.ministry-values article{display:grid;grid-template-columns:30px 1fr;column-gap:14px}.ministry-symbol{grid-row:span 2;font-size:26px}.ministry-values h3{margin:0 0 7px}.ministry-values p{grid-column:2}.worship-motif{height:135px;bottom:54px;opacity:.65}}
+
+/* Readable type, accessible controls and shared ministry branding. */
+:root{--gold:#80602b;--text-secondary:#53675c}
+body{font-size:16px}
+.icon{display:inline-block;width:24px;height:24px;flex:none;vertical-align:middle}
+.brand-logo{display:block;width:44px;height:44px;flex:none;object-fit:contain}
+.brand small{font-size:11px;letter-spacing:1.1px;line-height:1.5}
+.nav{font-size:15px;gap:23px}.nav>a{min-height:48px;display:flex;align-items:center}
+.team-label{font-size:11px;letter-spacing:1px;padding-left:18px}
+.eyebrow{font-size:12px;letter-spacing:1.6px}
+.lede{font-size:18px}.text-link,.button{font-size:15px}.button{min-height:48px;padding:15px 20px;gap:15px}.text-link{display:inline-flex;align-items:center;min-height:44px}
+.hero-actions{flex-wrap:wrap}.hero-facts{font-size:14px;gap:25px;line-height:1.5}.hero-facts strong{font-size:29px}
+.section-heading>p{font-size:16px;max-width:330px}.section-heading{gap:30px}
+.day-pill,.day-caption{font-size:12px}.day-heading h3{font-size:22px}
+.small-label{font-size:12px;letter-spacing:.8px;line-height:1.5}.card-top{gap:12px}.block-number{color:var(--gold)}
+.block-card h3{font-size:28px}.block-card p{font-size:16px}.card-bottom{font-size:14px}
+.resource-banner p{font-size:16px}.banner-note{font-size:13px;line-height:1.6;max-width:310px}.resource-banner .button{white-space:normal;text-align:center}
+.notice p{font-size:15px}.notice>.icon{color:var(--gold);width:28px;height:28px}
+.status,.pending{font-size:13px}.pending{flex:none;line-height:1.5}
+.resource-item h3{font-size:17px}.resource-item p{font-size:14px}.resource-item>div{min-width:0;overflow-wrap:anywhere}
+.resource-icon .icon{width:25px;height:25px}
+.content-panel p,.detail-list{font-size:17px}.overview p{font-size:18px}
+.filters label{font-size:14px}.filters input,.filters select{font-size:16px;min-height:48px}
+.result-count{font-size:14px}.back-link{font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.block-pagination{font-size:15px;align-items:center}.block-pagination a{min-height:44px;display:inline-flex;align-items:center}
+.footer-inner p,.footer-links{font-size:14px}.footer-links a{min-height:44px;display:inline-flex;align-items:center}.footer-links{flex-wrap:wrap;gap:12px 22px}.footer-base{font-size:13px;gap:20px;line-height:1.6}
+.ministry-intro-heading>p{font-size:16px}.ministry-values h3{font-size:17px}.ministry-values p{font-size:16px}
+.ministry-symbol{width:29px;height:29px;margin-bottom:14px;color:var(--gold)}
+table{font-size:16px}.schedule-type{font-size:13px}th{font-size:12px}.table-scroll:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.menu-toggle{min-height:48px;align-items:center;gap:8px;font-size:15px}.menu-toggle .icon{width:20px;height:20px}
+.drive-access{display:flex;align-items:center;justify-content:space-between;gap:28px;background:#edf0e7;border:1px solid #d7ddcf;border-radius:4px;padding:28px;margin:24px 0 32px}
+.drive-access h2{font-size:31px;margin-bottom:12px}.drive-access p{font-size:16px;color:var(--text-secondary);max-width:680px;margin:0}.drive-access .button{flex:none}.drive-access .icon{width:19px;height:19px}
+.planned-toggle{display:flex;align-items:center;gap:12px;min-height:48px;margin-top:24px;font-size:16px;cursor:pointer}.planned-toggle input{width:22px;height:22px;accent-color:var(--teal);flex:none}
+.formation-section:focus{outline:none}.empty-state{padding:40px 20px}.empty-state p{max-width:650px;margin:0 auto 22px}
+@media(max-width:1100px){.team-label{display:none}.brand small{font-size:10px;letter-spacing:.7px}.nav{gap:18px}.card-top{flex-wrap:wrap}.small-label{font-size:12px}.ministry-intro{grid-template-columns:1fr;gap:28px}.ministry-intro-heading>p{max-width:760px}.drive-access{align-items:flex-start;flex-direction:column}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;gap:32px;padding-top:45px}.hero-copy .lede{max-width:690px;font-size:18px}.hero h1{font-size:clamp(46px,7vw,66px)}.sacred-art{width:min(100%,420px);height:360px;justify-self:center}.cross{top:70px;height:120px}.cross:after{top:38px}.worship-motif{bottom:70px;height:155px}.art-caption{bottom:32px}.hero-facts{font-size:14px;gap:30px}.hero-actions{flex-direction:row;align-items:center}}
+@media(max-width:760px){.menu-toggle{display:inline-flex}.nav.open{gap:4px}.nav>a{padding:12px;font-size:16px}.section-heading>p{max-width:600px}.brand{font-size:20px;gap:10px}.brand small{font-size:10px;letter-spacing:.6px}.header-inner{min-height:88px}.day-heading h3{font-size:21px}.day-caption{font-size:12px}.pending{font-size:13px}.footer-base{flex-direction:column;gap:8px}.ministry-symbol{width:28px;height:28px}.resource-banner .banner-note{max-width:100%}.block-card p{font-size:16px}}
+@media(max-width:520px){.header-inner{width:calc(100% - 32px)}.brand{font-size:18px}.brand-logo{width:38px;height:38px}.brand small{max-width:170px;font-size:10px;letter-spacing:0;white-space:normal}.menu-toggle{padding:10px 8px}.hero .lede,.lede{font-size:17px}.hero-actions{gap:12px;align-items:flex-start}.hero-actions .button{width:100%}.hero-facts{gap:12px;justify-content:space-between;font-size:13px}.hero-facts strong{font-size:26px}.small-label{font-size:12px}.ministry-values{grid-template-columns:1fr;gap:25px}.ministry-values article{display:grid;grid-template-columns:30px 1fr;column-gap:14px}.ministry-symbol{grid-row:span 2}.ministry-values p{grid-column:2;font-size:16px}.ministry-values h3{font-size:18px;margin-bottom:9px}.day-heading h3{font-size:20px}.day-heading{flex-wrap:wrap}.day-caption{display:none}.resource-item{flex-wrap:wrap;padding:20px}.resource-item>div{flex:1}.pending{margin-left:47px}.status{font-size:13px}.drive-access{padding:23px;gap:23px}.drive-access h2{font-size:29px}.drive-access .button{width:100%;white-space:normal;text-align:center}.overview p{font-size:17px}.block-pagination{gap:20px;align-items:flex-start}.block-pagination a{flex:1;line-height:1.5}.footer-links{gap:8px 20px}.page-intro h1{overflow-wrap:anywhere}}
+@media(max-width:360px){.brand small{display:none}.brand{font-size:17px;gap:7px}.brand-logo{width:34px;height:34px}.menu-toggle{font-size:14px}.menu-toggle .icon{width:18px;height:18px}}

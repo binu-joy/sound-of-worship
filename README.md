@@ -28,7 +28,7 @@ Open the printed URL (normally http://127.0.0.1:4173). `npm run build` runs stri
 - Home: `#/` — five clickable cards, grouped into Day 1 and Day 2.
 - Formation blocks: `#/formation/01` through `#/formation/05`.
 - Programme: `#/programme` — illustrative timetable, with liturgy and other activities separate from the five blocks.
-- Resource library: `#/resources` — searchable and filterable placeholders, with an empty state and clear-filter action.
+- Resource library: `#/resources` — a restricted team Drive folder link, plus searchable and filterable planned resources behind a “Show planned resources” toggle. No individual resource files are linked yet.
 - About: `#/about` — purpose, intended audience and approval/access boundaries.
 
 Hash routing supports direct links and browser back/forward without server rewrite rules. A mobile navigation menu, skip link, focus handling, reduced-motion support and responsive tables are included. There is one `h1` per page.
@@ -67,3 +67,9 @@ The initial seven uploads have been organised in `reference-materials/`. Its REA
 The workflow in `.github/workflows/deploy.yml` builds on pushes to `main` and deploys only `dist/`. In repository Settings → Pages, select **GitHub Actions** as the build source. Deployment requires an authenticated GitHub account and a repository. The workflow is prepared locally; this README does not imply that a remote repository or live deployment exists.
 
 A public repository and public website expose their tracked source and displayed content. Keep ministry documents in restricted Google Drive folders and link to them once their URLs are available. Never force-add ignored internal files. Before each initial publication, inspect `git ls-files` to confirm that `reference-materials/`, `file-dump/`, credentials and uploaded Office files are absent.
+
+## Ministry branding and resource access
+
+The header uses the original Jesus Youth logo from the official UK website (`https://www.jesusyouth.co.uk/jylogo.svg`). The asset is stored in `src/assets/jesus-youth-logo.svg` without changing its proportions or colours. Other interface icons are consistent decorative SVGs.
+
+The shared Google Drive folder URL is a public-facing link, not a credential. Opening it relies on the visitor’s Google account and the folder’s existing permissions; the website does not grant access or verify membership. Individual document links and approval states remain pending. Planned resources are hidden by default so they are not mistaken for available downloads.
